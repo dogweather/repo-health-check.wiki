@@ -1,4 +1,4 @@
-**In a nutshell: analyze a GitHub project: is it well managed? Does it want help? Does it _accept_ help?**
+**GitHub project analyzer: is it well managed? Does it want help? Does it _accept_ help?**
 
 
 ## Use Cases
