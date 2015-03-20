@@ -1,5 +1,4 @@
-# ducking-octo-dangerzone
-**Analyze a GitHub project: Is it well managed? Does it want help? Does it _accept_ help?**
+**In a nutshell: analyze a GitHub project: is it well managed? Does it want help? Does it _accept_ help?**
 
 
 ## Use Cases
