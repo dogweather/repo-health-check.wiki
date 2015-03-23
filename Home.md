@@ -37,3 +37,7 @@ Quantitative measurements which can determine qualitative assessments.
 * # of forks
 * # of subscribers
 * ratio of # of tags to # of tags in use
+
+### See Also
+
+* https://www.quora.com/If-a-GitHub-project-has-a-lot-of-forks-what-are-some-guidelines-for-choosing-the-right-one
