@@ -1,4 +1,6 @@
-**GitHub project analyzer: is the project well managed? Do its maintainers want help? Do they _accept_ help?**
+# GitHub project analyzer 
+
+**Given a project; is it well managed? Do its maintainers want help? Do they _accept_ help?**
 
 
 ## Use Cases
