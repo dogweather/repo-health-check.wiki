@@ -1,4 +1,4 @@
-**GitHub project analyzer: is the project well managed? Do the maintainers want help? Do they _accept_ help?**
+**GitHub project analyzer: is the project well managed? Do its maintainers want help? Do they _accept_ help?**
 
 
 ## Use Cases
@@ -21,7 +21,7 @@ Code which will be able to;
 
 ## Automated Signals
 
-Quantitative measurements which can determine qualitative assessments.
+Quantitative measurements which can determine _qualitative_ assessments.
 
 * # of active branches
   * merged
@@ -37,6 +37,11 @@ Quantitative measurements which can determine qualitative assessments.
 * # of forks
 * # of subscribers
 * ratio of # of tags to # of tags in use
+
+### Other sources
+
+* Code Climate score
+* Travis CI passing
 
 ### See Also
 
