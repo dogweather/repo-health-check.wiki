@@ -12,7 +12,7 @@
 
 ## Objectives
 
-Code which will be able to;
+This will be a library which will be able to;
 
 * Determine: does Project _want_ help?
 * Determine: does Project _accept_ help?
