@@ -41,10 +41,19 @@ Quantitative measurements which can determine _qualitative_ assessments.
 * # of subscribers
 * ratio of # of tags to # of tags in use
 
+
+### Intermediate Metrics
+
+By using the raw signals listed above, we can calculate useful metrics. These metrics, then, will be the pieces that can form a judgement for the big questions.
+
+* How quickly are PRs being merged and closed?
+
+
 ### Other sources
 
 * Code Climate score
 * Travis CI passing
+
 
 ### See Also
 
