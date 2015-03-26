@@ -33,6 +33,7 @@ Quantitative measurements which can determine _qualitative_ assessments.
   * unmerged
 * # of open pull requests
   * proportion open:closed pull requests
+  * aging of pull requests
 * # of open issues
   * proportion open:closed issues
 * # of stars
