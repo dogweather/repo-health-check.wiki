@@ -5,6 +5,7 @@
 
 ## Use Cases
 
+* **A company** wants to see if all its projects are being managed similarly.
 * **A developer looking for a library** wants to compare management styles of a few alternatives.
 * **A developer thinking about contributing** to a project wants to know if it's worth it.
 * **A job candidate wants to know** how a prospective employer manages their projects.
