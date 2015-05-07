@@ -47,7 +47,7 @@ Quantitative measurements which can determine _qualitative_ assessments.
 
 By using the raw signals listed above, we can calculate useful metrics. These metrics, then, will be the pieces that can form a judgement for the big questions.
 
-* How quickly are PRs being merged and closed?
+* How quickly are PRs being merged and closed? I.e., "averaging 1 PR closed every three days." Based on closed PR's info.
 
 
 ### Other sources
