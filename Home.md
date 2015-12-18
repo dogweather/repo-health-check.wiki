@@ -61,6 +61,7 @@ By using the raw signals listed above, we can calculate useful metrics. These me
 * https://www.quora.com/If-a-GitHub-project-has-a-lot-of-forks-what-are-some-guidelines-for-choosing-the-right-one
 * https://github.com/gorillamania/repo-health
 * https://github.com/cfjedimaster/githubhealth
+* https://github.com/github/pages-health-check
 
 
 ### Useful Tech
