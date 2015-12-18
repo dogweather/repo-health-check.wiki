@@ -1,4 +1,4 @@
-# GitHub project analyzer 
+# Source code repo project analyzer 
 
 **Given a project, what's its management style? Do its maintainers want help? Do they _accept_ help?**
 
